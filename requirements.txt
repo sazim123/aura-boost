@@ -1,0 +1,5 @@
+numpy==1.26.4
+opencv-contrib-python==4.9.0.80
+mediapipe==0.10.14
+pyvirtualcam>=0.10.0
+Pillow>=10.0.0
