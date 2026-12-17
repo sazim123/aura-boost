@@ -16,6 +16,11 @@ class Opt:
         self.bg = "auto"
         self.mirror = False
         self.filter = 0
+        self.preview = True
+        self.compare = False
+        self.record = False
+        self.mic = None
+        self.virt = False
 
 
 def arr(*v):
